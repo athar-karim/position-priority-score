@@ -34,6 +34,16 @@ When recruiters have more open positions than they can work well at once, priori
 
 **Screens in the Demo:** Ranking and Focus List · Turnover Inputs · Checks · About
 
+## KPIs Covered
+
+| KPI | What It Measures |
+| --- | --- |
+| **Position Priority Score** | A weighted score from seven factors: department, team and grade turnover, vacancy, grade (seniority), recruitment difficulty and special request. |
+| **Turnover Factors** | Department, team and grade turnover behind three factors: the sum of twelve monthly rates, capped at 1. |
+| **Vacancies** | Open vacancies for each position, with a per-position cap carrying extra vacancies into the next cycle. |
+| **Weekly Recruiter Slots** | Recruiters × focus positions per recruiter, split between divisions in a fixed ratio. |
+| **Focus List Status** | Whether each position is on this week's focus list, next in line or maintenance. |
+
 ## How It Works
 
 ```text
